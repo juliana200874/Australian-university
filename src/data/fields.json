@@ -1,0 +1,362 @@
+[
+  {
+    "id": "medicine",
+    "name": "Medicine",
+    "icon": "\ud83c\udfe5",
+    "color": "bg-red-50 text-red-700",
+    "group": "Health",
+    "description": "Doctor of Medicine / MBBS; clinical training in public hospitals"
+  },
+  {
+    "id": "dentistry",
+    "name": "Dentistry",
+    "icon": "\ud83e\uddb7",
+    "color": "bg-pink-50 text-pink-700",
+    "group": "Health",
+    "description": "Bachelor or Doctor of Dental Surgery; oral health careers"
+  },
+  {
+    "id": "nursing",
+    "name": "Nursing",
+    "icon": "\ud83d\udc8a",
+    "color": "bg-cyan-50 text-cyan-700",
+    "group": "Health",
+    "description": "Bachelor of Nursing; Midwifery; Paramedicine"
+  },
+  {
+    "id": "pharmacy",
+    "name": "Pharmacy",
+    "icon": "\ud83d\udc89",
+    "color": "bg-sky-50 text-sky-700",
+    "group": "Health",
+    "description": "Bachelor or Master of Pharmacy; community and hospital pharmacy"
+  },
+  {
+    "id": "allied_health",
+    "name": "Allied Health",
+    "icon": "\ud83c\udfc3",
+    "color": "bg-teal-50 text-teal-700",
+    "group": "Health",
+    "description": "Physiotherapy, Occupational Therapy, Speech Pathology, Exercise Science"
+  },
+  {
+    "id": "public_health",
+    "name": "Public Health",
+    "icon": "\ud83c\udf0d",
+    "color": "bg-emerald-50 text-emerald-700",
+    "group": "Health",
+    "description": "Health policy, epidemiology, health promotion and global health"
+  },
+  {
+    "id": "civil_eng",
+    "name": "Civil Engineering",
+    "icon": "\ud83c\udfd7\ufe0f",
+    "color": "bg-blue-50 text-blue-700",
+    "group": "Engineering",
+    "description": "Structural, transport and environmental infrastructure engineering"
+  },
+  {
+    "id": "electrical_eng",
+    "name": "Electrical Engineering",
+    "icon": "\u26a1",
+    "color": "bg-yellow-50 text-yellow-700",
+    "group": "Engineering",
+    "description": "Power systems, electronics, renewable energy and controls"
+  },
+  {
+    "id": "mechanical_eng",
+    "name": "Mechanical Engineering",
+    "icon": "\u2699\ufe0f",
+    "color": "bg-slate-50 text-slate-700",
+    "group": "Engineering",
+    "description": "Thermal systems, manufacturing, robotics and automotive engineering"
+  },
+  {
+    "id": "software_eng",
+    "name": "Software Engineering",
+    "icon": "\ud83d\udcbb",
+    "color": "bg-indigo-50 text-indigo-700",
+    "group": "Engineering",
+    "description": "Software systems design, development and project engineering"
+  },
+  {
+    "id": "chemical_eng",
+    "name": "Chemical Engineering",
+    "icon": "\ud83e\uddea",
+    "color": "bg-purple-50 text-purple-700",
+    "group": "Engineering",
+    "description": "Process, materials and biochemical engineering"
+  },
+  {
+    "id": "mining_eng",
+    "name": "Mining Engineering",
+    "icon": "\u26cf\ufe0f",
+    "color": "bg-stone-50 text-stone-700",
+    "group": "Engineering",
+    "description": "Mine planning, geotechnics, and resource extraction engineering"
+  },
+  {
+    "id": "computer_science",
+    "name": "Computer Science",
+    "icon": "\ud83d\udda5\ufe0f",
+    "color": "bg-violet-50 text-violet-700",
+    "group": "IT",
+    "description": "Algorithms, systems, AI and software development"
+  },
+  {
+    "id": "information_systems",
+    "name": "Information Systems",
+    "icon": "\ud83d\udcca",
+    "color": "bg-purple-50 text-purple-700",
+    "group": "IT",
+    "description": "Business information systems, ERP and IT management"
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "icon": "\ud83d\udd12",
+    "color": "bg-red-50 text-red-700",
+    "group": "IT",
+    "description": "Network security, ethical hacking, digital forensics"
+  },
+  {
+    "id": "data_science",
+    "name": "Data Science & AI",
+    "icon": "\ud83e\udd16",
+    "color": "bg-indigo-50 text-indigo-700",
+    "group": "IT",
+    "description": "Machine learning, data analytics, AI and statistical modelling"
+  },
+  {
+    "id": "biology",
+    "name": "Biology",
+    "icon": "\ud83d\udd2c",
+    "color": "bg-green-50 text-green-700",
+    "group": "Sciences",
+    "description": "Biological sciences, genetics, microbiology and marine biology"
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "icon": "\ud83e\uddec",
+    "color": "bg-teal-50 text-teal-700",
+    "group": "Sciences",
+    "description": "Analytical, organic, physical and industrial chemistry"
+  },
+  {
+    "id": "physics",
+    "name": "Physics",
+    "icon": "\u269b\ufe0f",
+    "color": "bg-blue-50 text-blue-700",
+    "group": "Sciences",
+    "description": "Theoretical and applied physics, astrophysics and photonics"
+  },
+  {
+    "id": "earth_sciences",
+    "name": "Earth Sciences",
+    "icon": "\ud83c\udf0f",
+    "color": "bg-emerald-50 text-emerald-700",
+    "group": "Sciences",
+    "description": "Geology, geophysics, environmental science and oceanography"
+  },
+  {
+    "id": "maths",
+    "name": "Mathematics",
+    "icon": "\u2211",
+    "color": "bg-orange-50 text-orange-700",
+    "group": "Sciences",
+    "description": "Pure and applied mathematics, operations research"
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics & Actuarial",
+    "icon": "\ud83d\udcc8",
+    "color": "bg-amber-50 text-amber-700",
+    "group": "Sciences",
+    "description": "Actuarial studies, biostatistics and quantitative analysis"
+  },
+  {
+    "id": "law",
+    "name": "Law",
+    "icon": "\u2696\ufe0f",
+    "color": "bg-yellow-50 text-yellow-700",
+    "group": "Law",
+    "description": "Juris Doctor, LLB, graduate law programs"
+  },
+  {
+    "id": "criminology",
+    "name": "Criminology",
+    "icon": "\ud83d\udd0d",
+    "color": "bg-orange-50 text-orange-700",
+    "group": "Law",
+    "description": "Criminal justice, policing, forensic studies and corrections"
+  },
+  {
+    "id": "accounting",
+    "name": "Accounting",
+    "icon": "\ud83d\udcd1",
+    "color": "bg-green-50 text-green-700",
+    "group": "Business",
+    "description": "Financial accounting, auditing, taxation and CPA / CA pathway"
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "icon": "\ud83d\udcb5",
+    "color": "bg-emerald-50 text-emerald-700",
+    "group": "Business",
+    "description": "Corporate finance, investment banking, financial markets"
+  },
+  {
+    "id": "economics",
+    "name": "Economics",
+    "icon": "\ud83d\udcca",
+    "color": "bg-teal-50 text-teal-700",
+    "group": "Business",
+    "description": "Micro/macroeconomics, econometrics, policy analysis"
+  },
+  {
+    "id": "management",
+    "name": "Management",
+    "icon": "\ud83d\udccb",
+    "color": "bg-blue-50 text-blue-700",
+    "group": "Business",
+    "description": "Business management, strategy, operations and leadership"
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing",
+    "icon": "\ud83d\udce3",
+    "color": "bg-orange-50 text-orange-700",
+    "group": "Business",
+    "description": "Marketing strategy, digital marketing, brand management"
+  },
+  {
+    "id": "tourism",
+    "name": "Tourism & Hospitality",
+    "icon": "\u2708\ufe0f",
+    "color": "bg-sky-50 text-sky-700",
+    "group": "Business",
+    "description": "Hotel management, event management, tourism operations"
+  },
+  {
+    "id": "early_childhood",
+    "name": "Early Childhood Ed.",
+    "icon": "\ud83d\udc76",
+    "color": "bg-lime-50 text-lime-700",
+    "group": "Education",
+    "description": "Early childhood teaching, long day care and preschool"
+  },
+  {
+    "id": "primary_ed",
+    "name": "Primary Education",
+    "icon": "\ud83d\udcda",
+    "color": "bg-green-50 text-green-700",
+    "group": "Education",
+    "description": "Primary school teaching, K\u20136 curriculum"
+  },
+  {
+    "id": "secondary_ed",
+    "name": "Secondary Education",
+    "icon": "\ud83c\udfeb",
+    "color": "bg-teal-50 text-teal-700",
+    "group": "Education",
+    "description": "Secondary school teaching, Years 7\u201312"
+  },
+  {
+    "id": "architecture",
+    "name": "Architecture",
+    "icon": "\ud83c\udfdb\ufe0f",
+    "color": "bg-stone-50 text-stone-700",
+    "group": "Architecture & Design",
+    "description": "Architectural design, building design and construction"
+  },
+  {
+    "id": "urban_planning",
+    "name": "Urban Planning",
+    "icon": "\ud83d\uddfa\ufe0f",
+    "color": "bg-slate-50 text-slate-700",
+    "group": "Architecture & Design",
+    "description": "Land use planning, development assessment, transport planning"
+  },
+  {
+    "id": "industrial_design",
+    "name": "Industrial Design",
+    "icon": "\ud83c\udfa8",
+    "color": "bg-zinc-50 text-zinc-700",
+    "group": "Architecture & Design",
+    "description": "Product design, UX design, furniture and materials design"
+  },
+  {
+    "id": "psychology",
+    "name": "Psychology",
+    "icon": "\ud83e\udde0",
+    "color": "bg-pink-50 text-pink-700",
+    "group": "Social Sciences",
+    "description": "Psychological science, counselling, clinical training pathway"
+  },
+  {
+    "id": "social_work",
+    "name": "Social Work",
+    "icon": "\u2764\ufe0f",
+    "color": "bg-rose-50 text-rose-700",
+    "group": "Social Sciences",
+    "description": "Community services, child protection, NDIS and welfare"
+  },
+  {
+    "id": "political_science",
+    "name": "Political Science",
+    "icon": "\ud83c\udf10",
+    "color": "bg-blue-50 text-blue-700",
+    "group": "Social Sciences",
+    "description": "Government, international relations, policy and diplomacy"
+  },
+  {
+    "id": "languages",
+    "name": "Languages & Linguistics",
+    "icon": "\ud83d\udde3\ufe0f",
+    "color": "bg-amber-50 text-amber-700",
+    "group": "Social Sciences",
+    "description": "Modern languages, linguistics, translation and TESOL"
+  },
+  {
+    "id": "journalism",
+    "name": "Journalism & Media",
+    "icon": "\ud83d\udcf0",
+    "color": "bg-orange-50 text-orange-700",
+    "group": "Creative & Media",
+    "description": "News journalism, digital media, broadcasting and PR"
+  },
+  {
+    "id": "performing_arts",
+    "name": "Performing Arts",
+    "icon": "\ud83c\udfad",
+    "color": "bg-violet-50 text-violet-700",
+    "group": "Creative & Media",
+    "description": "Music, theatre, dance, performance and arts administration"
+  },
+  {
+    "id": "visual_arts",
+    "name": "Visual Arts & Design",
+    "icon": "\ud83d\udd8c\ufe0f",
+    "color": "bg-purple-50 text-purple-700",
+    "group": "Creative & Media",
+    "description": "Fine arts, graphic design, illustration and visual communication"
+  },
+  {
+    "id": "film_media",
+    "name": "Film & Media",
+    "icon": "\ud83c\udfac",
+    "color": "bg-red-50 text-red-700",
+    "group": "Creative & Media",
+    "description": "Film production, screenwriting, animation and digital media"
+  },
+  {
+    "id": "agriculture",
+    "name": "Agriculture",
+    "icon": "\ud83c\udf3f",
+    "color": "bg-emerald-50 text-emerald-700",
+    "group": "Agriculture",
+    "description": "Agricultural science, agribusiness, animal science, horticulture"
+  }
+]

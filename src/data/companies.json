@@ -1,0 +1,22 @@
+[
+  { "id": "atlassian",  "name": "Atlassian",           "fieldIds": ["it"],                    "website": "https://www.atlassian.com/company/careers" },
+  { "id": "canva",      "name": "Canva",                "fieldIds": ["it", "creative"],        "website": "https://www.canva.com/careers" },
+  { "id": "bhp",        "name": "BHP",                  "fieldIds": ["engineering", "science"],"website": "https://www.bhp.com/careers" },
+  { "id": "deloitte",   "name": "Deloitte",             "fieldIds": ["business", "it", "law"], "website": "https://www2.deloitte.com/au/en/careers.html" },
+  { "id": "pwc",        "name": "PwC Australia",        "fieldIds": ["business", "law", "it"], "website": "https://www.pwc.com.au/careers" },
+  { "id": "kpmg",       "name": "KPMG Australia",       "fieldIds": ["business", "law"],       "website": "https://home.kpmg/au/en/home/careers.html" },
+  { "id": "ey",         "name": "EY Australia",         "fieldIds": ["business", "law", "it"], "website": "https://www.ey.com/en_au/careers" },
+  { "id": "anz",        "name": "ANZ Bank",             "fieldIds": ["business", "it"],        "website": "https://www.anz.com.au/careers" },
+  { "id": "commbank",   "name": "Commonwealth Bank",    "fieldIds": ["business", "it"],        "website": "https://www.commbank.com.au/about-us/careers.html" },
+  { "id": "nab",        "name": "National Australia Bank","fieldIds": ["business", "it"],      "website": "https://www.nab.com.au/about-us/careers" },
+  { "id": "google",     "name": "Google Australia",     "fieldIds": ["it", "engineering"],     "website": "https://careers.google.com" },
+  { "id": "amazon",     "name": "Amazon / AWS",         "fieldIds": ["it", "engineering"],     "website": "https://www.amazon.jobs" },
+  { "id": "microsoft",  "name": "Microsoft Australia",  "fieldIds": ["it", "engineering"],     "website": "https://careers.microsoft.com" },
+  { "id": "arup",       "name": "Arup",                 "fieldIds": ["engineering", "architecture"], "website": "https://www.arup.com/careers" },
+  { "id": "allens",     "name": "Allens",               "fieldIds": ["law"],                   "website": "https://www.allens.com.au/careers" },
+  { "id": "hsf",        "name": "Herbert Smith Freehills","fieldIds": ["law"],                 "website": "https://www.herbertsmithfreehills.com/careers" },
+  { "id": "qhealth",    "name": "Queensland Health",    "fieldIds": ["medicine", "nursing"],   "website": "https://www.health.qld.gov.au/employment" },
+  { "id": "melbhealth", "name": "Melbourne Health",     "fieldIds": ["medicine", "nursing"],   "website": "https://www.mh.org.au/careers" },
+  { "id": "realestate", "name": "REA Group",            "fieldIds": ["it", "business"],        "website": "https://www.rea-group.com/careers" },
+  { "id": "seek",       "name": "Seek",                 "fieldIds": ["it", "business"],        "website": "https://www.seek.com.au/work-for-seek" }
+]

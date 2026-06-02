@@ -1,0 +1,3287 @@
+{
+  "unimelb-medicine": {
+    "atarCutoff": 99.9,
+    "ibCutoff": 44,
+    "source": "VTAC 2025"
+  },
+  "unimelb-dentistry": {
+    "atarCutoff": 99.0,
+    "ibCutoff": 43,
+    "source": "VTAC 2025"
+  },
+  "unimelb-nursing": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "unimelb-pharmacy": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "unimelb-allied_health": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "unimelb-public_health": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "unimelb-civil_eng": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "VTAC 2025"
+  },
+  "unimelb-electrical_eng": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "VTAC 2025"
+  },
+  "unimelb-mechanical_eng": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "VTAC 2025"
+  },
+  "unimelb-software_eng": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "VTAC 2025"
+  },
+  "unimelb-computer_science": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "VTAC 2025"
+  },
+  "unimelb-information_systems": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "unimelb-data_science": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "unimelb-biology": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "unimelb-chemistry": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "unimelb-physics": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "unimelb-earth_sciences": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "unimelb-maths": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "unimelb-statistics": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "unimelb-law": {
+    "atarCutoff": 99.0,
+    "ibCutoff": 42,
+    "source": "VTAC 2025"
+  },
+  "unimelb-criminology": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "unimelb-accounting": {
+    "atarCutoff": 93.0,
+    "ibCutoff": 38,
+    "source": "VTAC 2025"
+  },
+  "unimelb-finance": {
+    "atarCutoff": 93.0,
+    "ibCutoff": 38,
+    "source": "VTAC 2025"
+  },
+  "unimelb-economics": {
+    "atarCutoff": 93.0,
+    "ibCutoff": 38,
+    "source": "VTAC 2025"
+  },
+  "unimelb-management": {
+    "atarCutoff": 93.0,
+    "ibCutoff": 38,
+    "source": "VTAC 2025"
+  },
+  "unimelb-marketing": {
+    "atarCutoff": 93.0,
+    "ibCutoff": 38,
+    "source": "VTAC 2025"
+  },
+  "unimelb-primary_ed": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "unimelb-secondary_ed": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "unimelb-architecture": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "unimelb-urban_planning": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "unimelb-psychology": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "unimelb-social_work": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "unimelb-political_science": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "unimelb-languages": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "unimelb-journalism": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "unimelb-performing_arts": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "unimelb-visual_arts": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "unimelb-film_media": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "unimelb-agriculture": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "usyd-medicine": {
+    "atarCutoff": 99.9,
+    "ibCutoff": 44,
+    "source": "UAC 2025"
+  },
+  "usyd-dentistry": {
+    "atarCutoff": 99.0,
+    "ibCutoff": 43,
+    "source": "UAC 2025"
+  },
+  "usyd-nursing": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "usyd-pharmacy": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "usyd-allied_health": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "usyd-public_health": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "usyd-civil_eng": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "usyd-electrical_eng": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "usyd-mechanical_eng": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "usyd-software_eng": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "usyd-chemical_eng": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "usyd-computer_science": {
+    "atarCutoff": 89.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "usyd-information_systems": {
+    "atarCutoff": 84.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "usyd-cybersecurity": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "usyd-data_science": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "usyd-biology": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "usyd-chemistry": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "usyd-physics": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "usyd-earth_sciences": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "usyd-maths": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "usyd-statistics": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "usyd-law": {
+    "atarCutoff": 99.0,
+    "ibCutoff": 42,
+    "source": "UAC 2025"
+  },
+  "usyd-criminology": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "usyd-accounting": {
+    "atarCutoff": 93.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "usyd-finance": {
+    "atarCutoff": 93.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "usyd-economics": {
+    "atarCutoff": 93.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "usyd-management": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "usyd-marketing": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "usyd-primary_ed": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "usyd-secondary_ed": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "usyd-architecture": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "usyd-urban_planning": {
+    "atarCutoff": 84.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "usyd-psychology": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "usyd-social_work": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "usyd-political_science": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "usyd-languages": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "usyd-journalism": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "usyd-performing_arts": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "usyd-visual_arts": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "usyd-film_media": {
+    "atarCutoff": 76.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "usyd-agriculture": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "unsw-medicine": {
+    "atarCutoff": 99.0,
+    "ibCutoff": 42,
+    "source": "UAC 2025"
+  },
+  "unsw-dentistry": {
+    "atarCutoff": 99.0,
+    "ibCutoff": 42,
+    "source": "UAC 2025"
+  },
+  "unsw-nursing": {
+    "atarCutoff": 74.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "unsw-pharmacy": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-allied_health": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "unsw-public_health": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "unsw-civil_eng": {
+    "atarCutoff": 92.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "unsw-electrical_eng": {
+    "atarCutoff": 92.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "unsw-mechanical_eng": {
+    "atarCutoff": 92.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "unsw-software_eng": {
+    "atarCutoff": 92.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "unsw-chemical_eng": {
+    "atarCutoff": 92.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "unsw-mining_eng": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "unsw-computer_science": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-cybersecurity": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-data_science": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-biology": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "unsw-chemistry": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "unsw-physics": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "unsw-earth_sciences": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "unsw-maths": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "unsw-statistics": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-law": {
+    "atarCutoff": 98.5,
+    "ibCutoff": 42,
+    "source": "UAC 2025"
+  },
+  "unsw-criminology": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "unsw-accounting": {
+    "atarCutoff": 94.0,
+    "ibCutoff": 39,
+    "source": "UAC 2025"
+  },
+  "unsw-finance": {
+    "atarCutoff": 94.0,
+    "ibCutoff": 39,
+    "source": "UAC 2025"
+  },
+  "unsw-economics": {
+    "atarCutoff": 94.0,
+    "ibCutoff": 39,
+    "source": "UAC 2025"
+  },
+  "unsw-management": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-marketing": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-architecture": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-industrial_design": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "unsw-psychology": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "unsw-political_science": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "unsw-journalism": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "anu-medicine": {
+    "atarCutoff": 99.0,
+    "ibCutoff": 42,
+    "source": "UAC 2025"
+  },
+  "anu-civil_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "anu-electrical_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "anu-mechanical_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "anu-software_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "anu-computer_science": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "anu-cybersecurity": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "anu-data_science": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "anu-biology": {
+    "atarCutoff": 84.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "anu-chemistry": {
+    "atarCutoff": 84.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "anu-physics": {
+    "atarCutoff": 84.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "anu-earth_sciences": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "anu-maths": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "anu-statistics": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "anu-law": {
+    "atarCutoff": 98.5,
+    "ibCutoff": 41,
+    "source": "UAC 2025"
+  },
+  "anu-accounting": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "anu-finance": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "anu-economics": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "UAC 2025"
+  },
+  "anu-management": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "anu-political_science": {
+    "atarCutoff": 84.0,
+    "ibCutoff": 34,
+    "source": "UAC 2025"
+  },
+  "anu-languages": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "anu-psychology": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "uq-medicine": {
+    "atarCutoff": 99.5,
+    "ibCutoff": 44,
+    "source": "QTAC 2025"
+  },
+  "uq-dentistry": {
+    "atarCutoff": 98.0,
+    "ibCutoff": 42,
+    "source": "QTAC 2025"
+  },
+  "uq-nursing": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "uq-pharmacy": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "QTAC 2025"
+  },
+  "uq-allied_health": {
+    "atarCutoff": 84.0,
+    "ibCutoff": 34,
+    "source": "QTAC 2025"
+  },
+  "uq-public_health": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "uq-civil_eng": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "QTAC 2025"
+  },
+  "uq-electrical_eng": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "QTAC 2025"
+  },
+  "uq-mechanical_eng": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "QTAC 2025"
+  },
+  "uq-software_eng": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "QTAC 2025"
+  },
+  "uq-chemical_eng": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "QTAC 2025"
+  },
+  "uq-mining_eng": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-computer_science": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-information_systems": {
+    "atarCutoff": 76.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "uq-cybersecurity": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-data_science": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-biology": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "uq-chemistry": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "uq-physics": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "uq-earth_sciences": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "uq-maths": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-statistics": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-law": {
+    "atarCutoff": 96.0,
+    "ibCutoff": 39,
+    "source": "QTAC 2025"
+  },
+  "uq-criminology": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "uq-accounting": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "QTAC 2025"
+  },
+  "uq-finance": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "QTAC 2025"
+  },
+  "uq-economics": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "QTAC 2025"
+  },
+  "uq-management": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-marketing": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-secondary_ed": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "uq-psychology": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "uq-social_work": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "uq-architecture": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "QTAC 2025"
+  },
+  "uq-agriculture": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "uq-journalism": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "monash-medicine": {
+    "atarCutoff": 99.0,
+    "ibCutoff": 42,
+    "source": "VTAC 2025"
+  },
+  "monash-nursing": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "monash-pharmacy": {
+    "atarCutoff": 89.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-allied_health": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "monash-public_health": {
+    "atarCutoff": 76.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "monash-civil_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-electrical_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-mechanical_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-software_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-chemical_eng": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-computer_science": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "monash-information_systems": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "monash-cybersecurity": {
+    "atarCutoff": 84.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "monash-data_science": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "monash-biology": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "monash-chemistry": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "monash-physics": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "monash-earth_sciences": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "monash-maths": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "monash-statistics": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "monash-law": {
+    "atarCutoff": 97.0,
+    "ibCutoff": 40,
+    "source": "VTAC 2025"
+  },
+  "monash-accounting": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-finance": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-economics": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "VTAC 2025"
+  },
+  "monash-management": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "monash-marketing": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "monash-primary_ed": {
+    "atarCutoff": 67.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "monash-secondary_ed": {
+    "atarCutoff": 67.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "monash-psychology": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "monash-architecture": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "VTAC 2025"
+  },
+  "monash-journalism": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "uwa-medicine": {
+    "atarCutoff": 98.0,
+    "ibCutoff": 41,
+    "source": "TISC 2025"
+  },
+  "uwa-dentistry": {
+    "atarCutoff": 97.0,
+    "ibCutoff": 40,
+    "source": "TISC 2025"
+  },
+  "uwa-nursing": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "uwa-pharmacy": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-allied_health": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-civil_eng": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-electrical_eng": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-mechanical_eng": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-software_eng": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-chemical_eng": {
+    "atarCutoff": 83.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-mining_eng": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "TISC 2025"
+  },
+  "uwa-computer_science": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-data_science": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-biology": {
+    "atarCutoff": 74.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "uwa-chemistry": {
+    "atarCutoff": 74.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "uwa-physics": {
+    "atarCutoff": 74.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "uwa-earth_sciences": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "uwa-maths": {
+    "atarCutoff": 76.0,
+    "ibCutoff": 32,
+    "source": "TISC 2025"
+  },
+  "uwa-law": {
+    "atarCutoff": 92.0,
+    "ibCutoff": 38,
+    "source": "TISC 2025"
+  },
+  "uwa-accounting": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-finance": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-economics": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-management": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "TISC 2025"
+  },
+  "uwa-psychology": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "uwa-agriculture": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "uadelaide-medicine": {
+    "atarCutoff": 98.0,
+    "ibCutoff": 41,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-dentistry": {
+    "atarCutoff": 96.0,
+    "ibCutoff": 39,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-nursing": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-pharmacy": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-civil_eng": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-electrical_eng": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-mechanical_eng": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-software_eng": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-chemical_eng": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-mining_eng": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-computer_science": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-information_systems": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-cybersecurity": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-data_science": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-biology": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-chemistry": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-physics": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-earth_sciences": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-maths": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-law": {
+    "atarCutoff": 91.0,
+    "ibCutoff": 37,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-accounting": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-finance": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-economics": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-management": {
+    "atarCutoff": 76.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-psychology": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-architecture": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "SATAC 2025"
+  },
+  "uadelaide-agriculture": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "SATAC 2025"
+  },
+  "uts-nursing": {
+    "atarCutoff": 63.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "uts-civil_eng": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "uts-electrical_eng": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "uts-mechanical_eng": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "uts-software_eng": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "uts-computer_science": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "uts-information_systems": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "uts-cybersecurity": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "uts-data_science": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "uts-law": {
+    "atarCutoff": 90.5,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "uts-accounting": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "uts-finance": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "uts-economics": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "uts-management": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "uts-marketing": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "uts-architecture": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "uts-industrial_design": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "uts-journalism": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "uts-visual_arts": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "uts-film_media": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "rmit-civil_eng": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "rmit-electrical_eng": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "rmit-mechanical_eng": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "rmit-software_eng": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "rmit-computer_science": {
+    "atarCutoff": 73.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "rmit-cybersecurity": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "rmit-data_science": {
+    "atarCutoff": 73.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "rmit-accounting": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "rmit-finance": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "rmit-management": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "rmit-marketing": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "rmit-architecture": {
+    "atarCutoff": 76.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "rmit-industrial_design": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "rmit-visual_arts": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "rmit-film_media": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "rmit-journalism": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "curtin-nursing": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "curtin-pharmacy": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "TISC 2025"
+  },
+  "curtin-allied_health": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-civil_eng": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-electrical_eng": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-mechanical_eng": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-software_eng": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-chemical_eng": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-mining_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-computer_science": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-cybersecurity": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-data_science": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-earth_sciences": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "curtin-accounting": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "curtin-finance": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "curtin-economics": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "curtin-management": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "curtin-marketing": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "curtin-law": {
+    "atarCutoff": 85.0,
+    "ibCutoff": 34,
+    "source": "TISC 2025"
+  },
+  "curtin-architecture": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "unisa-nursing": {
+    "atarCutoff": 63.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "unisa-pharmacy": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "unisa-allied_health": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "unisa-civil_eng": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "SATAC 2025"
+  },
+  "unisa-mechanical_eng": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "SATAC 2025"
+  },
+  "unisa-computer_science": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "unisa-cybersecurity": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "unisa-accounting": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "unisa-management": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "SATAC 2025"
+  },
+  "unisa-marketing": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "SATAC 2025"
+  },
+  "unisa-early_childhood": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "unisa-primary_ed": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "unisa-secondary_ed": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "unisa-psychology": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "SATAC 2025"
+  },
+  "unisa-social_work": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "unisa-architecture": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "qut-nursing": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "qut-civil_eng": {
+    "atarCutoff": 77.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "qut-electrical_eng": {
+    "atarCutoff": 77.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "qut-mechanical_eng": {
+    "atarCutoff": 77.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "qut-software_eng": {
+    "atarCutoff": 77.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "qut-computer_science": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-cybersecurity": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-data_science": {
+    "atarCutoff": 74.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-law": {
+    "atarCutoff": 86.0,
+    "ibCutoff": 35,
+    "source": "QTAC 2025"
+  },
+  "qut-criminology": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "qut-accounting": {
+    "atarCutoff": 73.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-finance": {
+    "atarCutoff": 73.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-management": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-marketing": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-early_childhood": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "qut-secondary_ed": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "qut-architecture": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-psychology": {
+    "atarCutoff": 73.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-journalism": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "qut-visual_arts": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "qut-film_media": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "swinburne-civil_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "swinburne-electrical_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "swinburne-mechanical_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "swinburne-software_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "swinburne-chemical_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "swinburne-computer_science": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "swinburne-information_systems": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "swinburne-cybersecurity": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "swinburne-data_science": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "swinburne-accounting": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "swinburne-management": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "swinburne-marketing": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "swinburne-architecture": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "swinburne-industrial_design": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "swinburne-film_media": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "mq-nursing": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "mq-computer_science": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "mq-data_science": {
+    "atarCutoff": 76.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "mq-law": {
+    "atarCutoff": 87.0,
+    "ibCutoff": 35,
+    "source": "UAC 2025"
+  },
+  "mq-criminology": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "mq-accounting": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "mq-finance": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "mq-economics": {
+    "atarCutoff": 76.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "mq-management": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "mq-marketing": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "mq-statistics": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "mq-biology": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "mq-chemistry": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "mq-physics": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "mq-maths": {
+    "atarCutoff": 74.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "mq-psychology": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "mq-political_science": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "mq-languages": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "uow-nursing": {
+    "atarCutoff": 63.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "uow-allied_health": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "uow-civil_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "uow-electrical_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "uow-mechanical_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "uow-computer_science": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "uow-cybersecurity": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "uow-accounting": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "uow-management": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "uow-marketing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "uow-law": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "uow-early_childhood": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "uow-primary_ed": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "uow-secondary_ed": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "uow-psychology": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "uow-social_work": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "newcastle-medicine": {
+    "atarCutoff": 92.0,
+    "ibCutoff": 38,
+    "source": "UAC 2025"
+  },
+  "newcastle-nursing": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "newcastle-pharmacy": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "newcastle-allied_health": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "newcastle-civil_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "newcastle-electrical_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "newcastle-mechanical_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "newcastle-software_eng": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "newcastle-computer_science": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "newcastle-cybersecurity": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "newcastle-accounting": {
+    "atarCutoff": 63.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "newcastle-management": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "newcastle-law": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "UAC 2025"
+  },
+  "newcastle-psychology": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "UAC 2025"
+  },
+  "deakin-nursing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "deakin-allied_health": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "deakin-computer_science": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "deakin-cybersecurity": {
+    "atarCutoff": 66.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "deakin-data_science": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "deakin-law": {
+    "atarCutoff": 80.0,
+    "ibCutoff": 33,
+    "source": "VTAC 2025"
+  },
+  "deakin-accounting": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "deakin-finance": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "deakin-management": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "deakin-marketing": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "deakin-early_childhood": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "deakin-primary_ed": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "deakin-psychology": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "deakin-social_work": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "deakin-tourism": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "deakin-visual_arts": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "latrobe-nursing": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "latrobe-pharmacy": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "latrobe-allied_health": {
+    "atarCutoff": 73.0,
+    "ibCutoff": 31,
+    "source": "VTAC 2025"
+  },
+  "latrobe-public_health": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "latrobe-computer_science": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "latrobe-data_science": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "latrobe-accounting": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "VTAC 2025"
+  },
+  "latrobe-management": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "latrobe-law": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "VTAC 2025"
+  },
+  "latrobe-early_childhood": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "latrobe-primary_ed": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "latrobe-psychology": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "latrobe-social_work": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "latrobe-visual_arts": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "latrobe-performing_arts": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "griffith-nursing": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-allied_health": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "griffith-public_health": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-law": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "QTAC 2025"
+  },
+  "griffith-criminology": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "griffith-accounting": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "griffith-management": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-marketing": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-tourism": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "QTAC 2025"
+  },
+  "griffith-early_childhood": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-psychology": {
+    "atarCutoff": 67.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "griffith-social_work": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-journalism": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "griffith-performing_arts": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-visual_arts": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-film_media": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "griffith-political_science": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "flinders-medicine": {
+    "atarCutoff": 98.0,
+    "ibCutoff": 41,
+    "source": "SATAC 2025"
+  },
+  "flinders-nursing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "flinders-pharmacy": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "flinders-allied_health": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "SATAC 2025"
+  },
+  "flinders-computer_science": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "flinders-law": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "SATAC 2025"
+  },
+  "flinders-criminology": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "flinders-accounting": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "flinders-management": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "SATAC 2025"
+  },
+  "flinders-secondary_ed": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "flinders-psychology": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "SATAC 2025"
+  },
+  "flinders-social_work": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "SATAC 2025"
+  },
+  "jcu-medicine": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "QTAC 2025"
+  },
+  "jcu-dentistry": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "QTAC 2025"
+  },
+  "jcu-nursing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "jcu-pharmacy": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "jcu-allied_health": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "jcu-public_health": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "jcu-computer_science": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "QTAC 2025"
+  },
+  "jcu-law": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "jcu-accounting": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "QTAC 2025"
+  },
+  "jcu-management": {
+    "atarCutoff": 56.0,
+    "ibCutoff": 28,
+    "source": "QTAC 2025"
+  },
+  "jcu-tourism": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "jcu-earth_sciences": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "jcu-biology": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "jcu-agriculture": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "jcu-psychology": {
+    "atarCutoff": 63.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "murdoch-nursing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "murdoch-law": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "TISC 2025"
+  },
+  "murdoch-criminology": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "murdoch-computer_science": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "murdoch-cybersecurity": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "murdoch-accounting": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "murdoch-management": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "murdoch-biology": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "murdoch-chemistry": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "murdoch-earth_sciences": {
+    "atarCutoff": 57.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "murdoch-psychology": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "murdoch-social_work": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "wsu-medicine": {
+    "atarCutoff": 88.0,
+    "ibCutoff": 36,
+    "source": "UAC 2025"
+  },
+  "wsu-nursing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "wsu-allied_health": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "wsu-law": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "wsu-criminology": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "wsu-computer_science": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "wsu-cybersecurity": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "wsu-accounting": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "wsu-management": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "wsu-psychology": {
+    "atarCutoff": 67.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "wsu-social_work": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "wsu-early_childhood": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "wsu-secondary_ed": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "utas-medicine": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "UTAS 2025"
+  },
+  "utas-nursing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UTAS 2025"
+  },
+  "utas-pharmacy": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "UTAS 2025"
+  },
+  "utas-allied_health": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UTAS 2025"
+  },
+  "utas-law": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UTAS 2025"
+  },
+  "utas-computer_science": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UTAS 2025"
+  },
+  "utas-accounting": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UTAS 2025"
+  },
+  "utas-management": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UTAS 2025"
+  },
+  "utas-biology": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UTAS 2025"
+  },
+  "utas-chemistry": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UTAS 2025"
+  },
+  "utas-physics": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UTAS 2025"
+  },
+  "utas-earth_sciences": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UTAS 2025"
+  },
+  "utas-agriculture": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UTAS 2025"
+  },
+  "utas-psychology": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UTAS 2025"
+  },
+  "ecu-nursing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "ecu-allied_health": {
+    "atarCutoff": 63.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "ecu-computer_science": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "ecu-cybersecurity": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "ecu-accounting": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "ecu-management": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "TISC 2025"
+  },
+  "ecu-early_childhood": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "ecu-primary_ed": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "ecu-psychology": {
+    "atarCutoff": 63.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "ecu-social_work": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "ecu-visual_arts": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "TISC 2025"
+  },
+  "vu-nursing": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "vu-allied_health": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "vu-civil_eng": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "vu-computer_science": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "VTAC 2025"
+  },
+  "vu-accounting": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "VTAC 2025"
+  },
+  "vu-management": {
+    "atarCutoff": 53.0,
+    "ibCutoff": 27,
+    "source": "VTAC 2025"
+  },
+  "vu-early_childhood": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "VTAC 2025"
+  },
+  "vu-psychology": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "ucanberra-nursing": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "ucanberra-allied_health": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "ucanberra-computer_science": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "ucanberra-law": {
+    "atarCutoff": 75.0,
+    "ibCutoff": 32,
+    "source": "UAC 2025"
+  },
+  "ucanberra-accounting": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "ucanberra-management": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "ucanberra-early_childhood": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "ucanberra-primary_ed": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "ucanberra-psychology": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "ucanberra-journalism": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "scu-nursing": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "scu-allied_health": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "scu-law": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "scu-accounting": {
+    "atarCutoff": 56.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "scu-management": {
+    "atarCutoff": 54.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "scu-tourism": {
+    "atarCutoff": 54.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "scu-psychology": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "acu-nursing": {
+    "atarCutoff": 63.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "acu-allied_health": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "acu-early_childhood": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "acu-primary_ed": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "acu-secondary_ed": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "acu-psychology": {
+    "atarCutoff": 66.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "acu-social_work": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "acu-management": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "bond-law": {
+    "atarCutoff": 82.0,
+    "ibCutoff": 33,
+    "source": "QTAC 2025"
+  },
+  "bond-accounting": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "bond-finance": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "bond-economics": {
+    "atarCutoff": 72.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "bond-management": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "bond-marketing": {
+    "atarCutoff": 70.0,
+    "ibCutoff": 31,
+    "source": "QTAC 2025"
+  },
+  "bond-tourism": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "bond-film_media": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "bond-visual_arts": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "notredame-medicine": {
+    "atarCutoff": 90.0,
+    "ibCutoff": 37,
+    "source": "TISC 2025"
+  },
+  "notredame-nursing": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "notredame-allied_health": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "TISC 2025"
+  },
+  "notredame-law": {
+    "atarCutoff": 78.0,
+    "ibCutoff": 32,
+    "source": "TISC 2025"
+  },
+  "notredame-primary_ed": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "notredame-secondary_ed": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "TISC 2025"
+  },
+  "notredame-management": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "TISC 2025"
+  },
+  "torrens-management": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "SATAC 2025"
+  },
+  "torrens-marketing": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "SATAC 2025"
+  },
+  "torrens-accounting": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "SATAC 2025"
+  },
+  "torrens-tourism": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "SATAC 2025"
+  },
+  "torrens-visual_arts": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "SATAC 2025"
+  },
+  "torrens-industrial_design": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "SATAC 2025"
+  },
+  "torrens-film_media": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "SATAC 2025"
+  },
+  "csu-nursing": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "csu-pharmacy": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "csu-agriculture": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "csu-early_childhood": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "csu-primary_ed": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "csu-accounting": {
+    "atarCutoff": 56.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "csu-management": {
+    "atarCutoff": 54.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "csu-psychology": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "UAC 2025"
+  },
+  "csu-social_work": {
+    "atarCutoff": 56.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "csu-criminology": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "cdu-nursing": {
+    "atarCutoff": 56.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "cdu-law": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "cdu-computer_science": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "UAC 2025"
+  },
+  "cdu-management": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "UAC 2025"
+  },
+  "cdu-early_childhood": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "cdu-primary_ed": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "cdu-social_work": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "cdu-criminology": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "UAC 2025"
+  },
+  "fed-nursing": {
+    "atarCutoff": 56.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "fed-mining_eng": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "VTAC 2025"
+  },
+  "fed-computer_science": {
+    "atarCutoff": 54.0,
+    "ibCutoff": 27,
+    "source": "VTAC 2025"
+  },
+  "fed-accounting": {
+    "atarCutoff": 54.0,
+    "ibCutoff": 27,
+    "source": "VTAC 2025"
+  },
+  "fed-management": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "VTAC 2025"
+  },
+  "fed-early_childhood": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "VTAC 2025"
+  },
+  "fed-psychology": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "VTAC 2025"
+  },
+  "fed-performing_arts": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "VTAC 2025"
+  },
+  "fed-visual_arts": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "VTAC 2025"
+  },
+  "usc-nursing": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "QTAC 2025"
+  },
+  "usc-allied_health": {
+    "atarCutoff": 62.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "usc-accounting": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "usc-management": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "usc-tourism": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "usc-early_childhood": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "usc-computer_science": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "usc-psychology": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "usq-nursing": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "QTAC 2025"
+  },
+  "usq-civil_eng": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "usq-mechanical_eng": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "usq-electrical_eng": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "usq-computer_science": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "usq-accounting": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "usq-management": {
+    "atarCutoff": 53.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "usq-early_childhood": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "usq-primary_ed": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "usq-secondary_ed": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "usq-psychology": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "usq-agriculture": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "usq-law": {
+    "atarCutoff": 68.0,
+    "ibCutoff": 30,
+    "source": "QTAC 2025"
+  },
+  "une-nursing": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "une-agriculture": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "UAC 2025"
+  },
+  "une-law": {
+    "atarCutoff": 65.0,
+    "ibCutoff": 30,
+    "source": "UAC 2025"
+  },
+  "une-accounting": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "une-management": {
+    "atarCutoff": 53.0,
+    "ibCutoff": 26,
+    "source": "UAC 2025"
+  },
+  "une-early_childhood": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "une-primary_ed": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "une-secondary_ed": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "une-psychology": {
+    "atarCutoff": 58.0,
+    "ibCutoff": 28,
+    "source": "UAC 2025"
+  },
+  "une-social_work": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "UAC 2025"
+  },
+  "cqu-nursing": {
+    "atarCutoff": 56.0,
+    "ibCutoff": 28,
+    "source": "QTAC 2025"
+  },
+  "cqu-mining_eng": {
+    "atarCutoff": 60.0,
+    "ibCutoff": 29,
+    "source": "QTAC 2025"
+  },
+  "cqu-computer_science": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "cqu-accounting": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "cqu-management": {
+    "atarCutoff": 50.0,
+    "ibCutoff": 24,
+    "source": "QTAC 2025"
+  },
+  "cqu-early_childhood": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "cqu-secondary_ed": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  },
+  "cqu-psychology": {
+    "atarCutoff": 55.0,
+    "ibCutoff": 27,
+    "source": "QTAC 2025"
+  },
+  "cqu-social_work": {
+    "atarCutoff": 52.0,
+    "ibCutoff": 26,
+    "source": "QTAC 2025"
+  }
+}
